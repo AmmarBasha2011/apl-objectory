@@ -1,20 +1,20 @@
 {
-  "name": "objectory",
-  "package": "objectory",
-  "version": "1.0.0",
-  "title": "مكتبة objectory — مكتبة objectory للغة APL للغة APL",
-  "description": "مكتبة objectory للغة APL. كلمات عربية للغة APL تلف حزمة objectory.",
-  "entry": "objectory_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "objectory"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "objectory"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-objectory"
+ "name": "objectory",
+ "package": "objectory",
+ "version": "1.0.0",
+ "title": "مكتبة objectory للغة APL",
+ "description": "مكتبة objectory للغة APL. كلمات عربية للغة APL تلف حزمة objectory.",
+ "entry": "objectory_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "objectory"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "objectory"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-objectory"
 }
