@@ -3,7 +3,7 @@
  "package": "objectory",
  "version": "1.0.0",
  "title": "مكتبة objectory للغة APL",
- "description": "مكتبة objectory للغة APL. كلمات عربية للغة APL تلف حزمة objectory.",
+ "description": "بناء الكائنات عبر المصانع بأسماء عربية: السجلّ والحقن والإنشاء.",
  "entry": "objectory_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
